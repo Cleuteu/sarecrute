@@ -85,7 +85,7 @@
   },
   "SR-DPUNC": {
    "description": "En équine, prises de sang et cathéters en autonomie, sutures, radiographie · Canine vue pendant les études, hospitalisation, imagerie et anesthésie · Recherche un encadrement pour démarrer en canine, médecine interne et urgences",
-   "empreinte": "be3de36ad829cfdf",
+   "empreinte": "13cd7f82d201d7f0",
    "ajustements": {
     "titre": "Vétérinaire canin/équin",
     "pratiques": [
@@ -133,16 +133,6 @@
    "description": "Autonome en consultation et convenance chien et chat, premières chirurgies des tissus mous · Long stage de dernière année avec un vrai volume de chirurgie · Recherche une équipe où les cas se discutent, idéalement en urgences",
    "empreinte": "51ae1add4a197605",
    "ajustements": {},
-   "publie_le": "2026-10-28"
-  },
-  "SR-GEYMI": {
-   "description": "Consultation canine et urgences en autonomie · Nombreuses années d'exercice en urgences · Recherche un poste durable en structure indépendante, association envisageable, soirées et dimanches possibles, sans nuits en routine",
-   "empreinte": "a4aee28274b89c88",
-   "ajustements": {
-    "specialites": [
-     "Urgences"
-    ]
-   },
    "publie_le": "2026-10-28"
   },
   "SR-HIAM1": {
@@ -346,6 +336,13 @@
   "SR-EHC9L": {
    "ajustements": {
     "specialites": []
+   }
+  },
+  "SR-GEYMI": {
+   "ajustements": {
+    "specialites": [
+     "Urgences"
+    ]
    }
   },
   "SR-KNWZO": {
