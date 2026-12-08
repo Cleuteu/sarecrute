@@ -30,7 +30,7 @@
   },
   "GRVASC": {
    "description": "Activité mixte rurale et canine, avec un peu de petits ruminants et d'équine · Équipement complet (radio numérique, échographie, gaz du sang, laser thérapeutique), véhicules fournis · Logement meublé pour démarrer, association envisageable",
-   "srcHash": "f9f16a367c7c50a1"
+   "srcHash": "7715f19010bcaeff"
   },
   "H3pCoU": {
    "description": "Plateau technique complet (scanner, échographie, endoscopie) · Grande équipe pluridisciplinaire, nombreuses spécialités · Possibilité d'évolution",
@@ -39,6 +39,10 @@
   "H5d20Z": {
    "description": "Clinique 100% canine, récente et spacieuse · Équipe solide, accompagnement assuré · Ambiance bienveillante et formation",
    "srcHash": "a24ff8475637d77c"
+  },
+  "I4sLLM": {
+   "description": "Activité mixte : canine, équine et rurale · Plateau technique complet, radio et échographie fixes et portatives, endoscopie canine et équine, gastroscopie, laser, laboratoire · Hospitalisation des petits et des grands animaux, astreintes dans le cadre du service de garde",
+   "srcHash": "3d943147629e82f2"
   },
   "K0OhWT": {
    "description": "Pratiques avancées : cardio, ophtalmo, orthopédie, ostéopathie, acupuncture · Aucune garde · Formation et logement possibles",
@@ -112,10 +116,6 @@
    "description": "Matériel moderne, espace physiothérapie sur place · Petite équipe soudée, aucune garde · Association possible à moyen terme",
    "srcHash": "8474a1b7f625d79f"
   },
-  "pGoKUz": {
-   "description": "Débutants bienvenus, accompagnement réel en consultation et chirurgie · Plateau technique complet : radiographie numérique, échographie, laboratoire, hospitalisation séparée · Aucune garde ni astreinte, temps plein ou temps partiel possible",
-   "srcHash": "9bf9025e4c4deacf"
-  },
   "qztDWV": {
    "description": "Clinique canine bien équipée · Encadrement pédagogue pour jeunes diplômés · Gardes tournantes limitées",
    "srcHash": "67d9c2f1f441c300"
@@ -142,15 +142,11 @@
   },
   "xPLMFL": {
    "description": "Plateau technique complet : échographie abdominale et cardiaque, radio numérique, endoscopie, laboratoire, anesthésie gazeuse · Équipe pluridisciplinaire, centre de physiothérapie avec tapis immergé · Astreintes régulées par plateforme, association possible à terme, dépannage logement à l'arrivée",
-   "srcHash": "2c1a68f8a30a12a5"
+   "srcHash": "5e6179d76ccd30dc"
   },
   "xRWKY0": {
    "description": "Poste orienté médecine interne, la chirurgie reste possible sans être indispensable · Plateau technique complet : échographie, radio numérique, laboratoire · Aucune astreinte, temps plein ou temps partiel",
    "srcHash": "db606d2eff3a04fa"
-  },
-  "yeRZGH": {
-   "description": "Centre de référé pluridisciplinaire, scanner et IRM · Équipe large et spécialisée · Poste dédié en neurologie",
-   "srcHash": "9c83ddf679ecf92a"
   },
   "zF3AOI": {
    "description": "Centre de référés neuf, plateau technique de pointe · Programme de mentorat : accompagnement dès les premières soirées et les premières nuits · Aucune astreinte, planning adaptable et aide à la recherche de logement",

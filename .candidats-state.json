@@ -65,12 +65,6 @@
    "ajustements": {},
    "publie_le": "2026-10-28"
   },
-  "SR-CUQ1L": {
-   "description": "Autonome en vêlage, césarienne bovine, médecine individuelle et chirurgie de convenance · Mixte à dominante rurale, gardes mixtes déjà assurées en autonomie · Recherche une vraie mixte et une formation à l'échographie de gestation",
-   "empreinte": "94faf1d56cd56e71",
-   "ajustements": {},
-   "publie_le": "2026-10-28"
-  },
   "SR-DKG3J": {
    "description": "Gestes de base acquis en stage : cathéters, prises de sang, injections, castrations de chats · Stages en clientèle canine et féline, dont un en urgences · Vise une structure formatrice, accompagnement en chirurgie souhaité",
    "empreinte": "bd4573edbac64122",
@@ -171,6 +165,12 @@
    "ajustements": {},
    "publie_le": "2026-11-24"
   },
+  "SR-MAGZO": {
+   "description": "Autonome en chirurgie de convenance, en radiographie et en échographie abdominale · Gardes de nuit et suivi d'hospitalisation pendant le cursus · Recherche une équipe soudée qui accompagne la montée en chirurgie des tissus mous",
+   "empreinte": "df46e1e75fd33b02",
+   "ajustements": {},
+   "publie_le": "2026-12-08"
+  },
   "SR-MIAAT": {
    "description": "Autonome en consultation chien et chat, prévention, prises de sang, castrations, détartrages · Expérience généraliste à rythme soutenu et remplacement en solo · Recherche un accompagnement en imagerie et en médecine interne",
    "empreinte": "5fb70372cb3f3ede",
@@ -193,17 +193,6 @@
    "description": "Consultation canine, convenance cryptorchides compris et échographie abdominale en autonomie · Chirurgie plus lourde et d'urgence déjà abordée · Poste généraliste visé, avec une équipe qui appuie une formation en médecine interne",
    "empreinte": "5da15f32a0765843",
    "ajustements": {},
-   "publie_le": "2026-10-28"
-  },
-  "SR-NMMMF": {
-   "description": "Consultations canines en stage, ovariectomies et castrations de chat sous supervision · Stages en canine et en équine, du petit cabinet au centre hospitalier · Recherche une structure formatrice, idéalement avec de l'équine",
-   "empreinte": "878e2addebc94142",
-   "ajustements": {
-    "pratiques": [
-     "Canine",
-     "Equine"
-    ]
-   },
    "publie_le": "2026-10-28"
   },
   "SR-OSCNI": {
@@ -235,6 +224,12 @@
    "empreinte": "ccc2121e03dea7c5",
    "ajustements": {},
    "publie_le": "2026-10-28"
+  },
+  "SR-TEKNQ": {
+   "description": "Gestes encadrés en urgences : sutures de plaies et sondages urinaires · Expérience du service d'urgences pendant les études, nuits comprises · Recherche une équipe qui forme, en chirurgie de convenance notamment",
+   "empreinte": "f6a5234b39893ed0",
+   "ajustements": {},
+   "publie_le": "2026-12-08"
   },
   "SR-TTOC1": {
    "description": "Castrations de chat et consultations simples en autonomie · Formation clinique en chirurgie, médecine interne, imagerie et urgences · Souhaite une équipe qui forme les juniors, avec un appui en chirurgie et en échographie",
@@ -269,7 +264,7 @@
   },
   "SR-XRQCM": {
    "description": "Gestes de base en canine : prises de sang, injections, cathéters et radiographie · Habitude du suivi d'hospitalisation et des nuits · Vise une petite structure qui accompagne la montée en consultation et en chirurgie de convenance",
-   "empreinte": "4e5c8eabdcf6b2a3",
+   "empreinte": "433956f5e4342acb",
    "ajustements": {},
    "publie_le": "2026-12-03"
   },
@@ -350,6 +345,14 @@
     "specialites": [
      "Echographie",
      "Urgences"
+    ]
+   }
+  },
+  "SR-NMMMF": {
+   "ajustements": {
+    "pratiques": [
+     "Canine",
+     "Equine"
     ]
    }
   },
