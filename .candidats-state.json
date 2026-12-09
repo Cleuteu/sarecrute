@@ -31,18 +31,6 @@
    "ajustements": {},
    "publie_le": "2026-11-11"
   },
-  "SR-AYZOG": {
-   "description": "Consultations vaccinales, convenance féline et prophylaxie bovine en autonomie · Expérience d'ASV et stages encadrés par des spécialistes · Recherche un poste durable en canine pour se former aux urgences, rurale en complément",
-   "empreinte": "b67e3bbc81f96855",
-   "ajustements": {
-    "titre": "Vétérinaire canin/rural",
-    "pratiques": [
-     "Canine",
-     "Bovins"
-    ]
-   },
-   "publie_le": "2026-10-28"
-  },
   "SR-BEMQN": {
    "description": "Consultation, médecine générale et médecine interne · Expérience confirmée en canine, débuts en remplacements · Recherche un poste salarié à dominante médicale, avec peu de gardes",
    "empreinte": "ceba89a8d079ce3d",
@@ -225,6 +213,12 @@
    "ajustements": {},
    "publie_le": "2026-10-28"
   },
+  "SR-RXYPX": {
+   "description": "Chirurgie des tissus mous en autonomie : torsions d'estomac, entérotomies · Parcours en clientèle mixte, échographie abdominale de diagnostic · Cherche une organisation souple et un accompagnement pour progresser en orthopédie",
+   "empreinte": "4c9e76cfbd1ec808",
+   "ajustements": {},
+   "publie_le": "2026-12-09"
+  },
   "SR-TEKNQ": {
    "description": "Gestes encadrés en urgences : sutures de plaies et sondages urinaires · Expérience du service d'urgences pendant les études, nuits comprises · Recherche une équipe qui forme, en chirurgie de convenance notamment",
    "empreinte": "f6a5234b39893ed0",
@@ -304,6 +298,15 @@
     "specialites": [
      "Médecine interne",
      "Urgences"
+    ]
+   }
+  },
+  "SR-AYZOG": {
+   "ajustements": {
+    "titre": "Vétérinaire canin/rural",
+    "pratiques": [
+     "Canine",
+     "Bovins"
     ]
    }
   },
