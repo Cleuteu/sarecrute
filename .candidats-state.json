@@ -135,12 +135,6 @@
    "ajustements": {},
    "publie_le": "2026-10-28"
   },
-  "SR-IFGFH": {
-   "description": "Consultation et convenance féline en autonomie, à l'aise en urgence · Gros volume de gardes, nuits d'hospitalisation et soins intensifs · Recherche une structure à taille humaine, avec des confrères expérimentés pour progresser",
-   "empreinte": "a51f0780ac601e4c",
-   "ajustements": {},
-   "publie_le": "2026-10-28"
-  },
   "SR-JPQJD": {
    "description": "Consultation chien et chat, castrations en autonomie, stérilisations déjà pratiquées · Stages en clientèle canine durant le cursus · Recherche une clinique canine qui forme à la stérilisation, NAC appréciés",
    "empreinte": "bbb7ec18ded5c2b7",
@@ -213,6 +207,12 @@
    "ajustements": {},
    "publie_le": "2026-10-28"
   },
+  "SR-RK6GR": {
+   "description": "Consultation canine et chirurgie de convenance en autonomie · Expérience en équine : médecine générale, reproduction et échographie de jument · Recherche une équipe où l'on discute les cas et accompagne la montée en imagerie",
+   "empreinte": "d7295db96fcf7dbe",
+   "ajustements": {},
+   "publie_le": "2026-12-10"
+  },
   "SR-RXYPX": {
    "description": "Chirurgie des tissus mous en autonomie : torsions d'estomac, entérotomies · Parcours en clientèle mixte, échographie abdominale de diagnostic · Cherche une organisation souple et un accompagnement pour progresser en orthopédie",
    "empreinte": "4c9e76cfbd1ec808",
@@ -230,6 +230,12 @@
    "empreinte": "1cec11f07288724a",
    "ajustements": {},
    "publie_le": "2026-11-27"
+  },
+  "SR-TXXN2": {
+   "description": "Médecine générale canine en autonomie : consultation, vaccination et préventif · Expérience de la médecine d'urgence en canine · Recherche une équipe formatrice pour progresser en chirurgie et en imagerie",
+   "empreinte": "09223809b8ce76ca",
+   "ajustements": {},
+   "publie_le": "2026-12-10"
   },
   "SR-VVKGZ": {
    "description": "Autonome en médecine courante bovine et canine, à l'aise en médecine interne canine · Convenance chien et chat, vêlages et césariennes pratiqués · Recherche une équipe rurale pour progresser en obstétrique et en chirurgie bovine",

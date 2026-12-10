@@ -32,10 +32,6 @@
    "description": "Activité mixte rurale et canine, avec un peu de petits ruminants et d'équine · Équipement complet (radio numérique, échographie, gaz du sang, laser thérapeutique), véhicules fournis · Logement meublé pour démarrer, association envisageable",
    "srcHash": "7715f19010bcaeff"
   },
-  "H3pCoU": {
-   "description": "Plateau technique complet (scanner, échographie, endoscopie) · Grande équipe pluridisciplinaire, nombreuses spécialités · Possibilité d'évolution",
-   "srcHash": "7948a14286e36c56"
-  },
   "H5d20Z": {
    "description": "Clinique 100% canine, récente et spacieuse · Équipe solide, accompagnement assuré · Ambiance bienveillante et formation",
    "srcHash": "a24ff8475637d77c"
@@ -44,9 +40,13 @@
    "description": "Activité mixte : canine, équine et rurale · Plateau technique complet, radio et échographie fixes et portatives, endoscopie canine et équine, gastroscopie, laser, laboratoire · Hospitalisation des petits et des grands animaux, astreintes dans le cadre du service de garde",
    "srcHash": "3d943147629e82f2"
   },
+  "JhQdT2": {
+   "description": "Plateforme d'urgences 24h/24 dans une structure neuve · Plateau technique complet : scanner, échographie cardiaque et abdominale, endoscopie, laboratoire · ASV présentes toutes les nuits, chambre de garde dédiée",
+   "srcHash": "cde345b55ade9e39"
+  },
   "K0OhWT": {
    "description": "Pratiques avancées : cardio, ophtalmo, orthopédie, ostéopathie, acupuncture · Aucune garde · Formation et logement possibles",
-   "srcHash": "69eefc659560b3f9"
+   "srcHash": "9cecff71a3a7e3d5"
   },
   "MFBwsW": {
    "description": "Activité mixte rurale et canine, clientèle d'éleveurs accueillante · Équipement complet pour l'activité courante, analyseurs biochimie et hématologie récents · Accompagnement possible par le cédant lors de la reprise",
@@ -118,7 +118,7 @@
   },
   "qztDWV": {
    "description": "Clinique canine bien équipée · Encadrement pédagogue pour jeunes diplômés · Gardes tournantes limitées",
-   "srcHash": "67d9c2f1f441c300"
+   "srcHash": "584cf7f6c9736e01"
   },
   "rKSm9T": {
    "description": "Plateau technique complet (radio numérique, échographie, laboratoire, anesthésie gazeuse) · Gardes exclusivement rurales, jamais d'appel de nuit pour les animaux de compagnie · Logement, véhicule et téléphone fournis, débutants bienvenus",
