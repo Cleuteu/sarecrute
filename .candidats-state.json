@@ -83,18 +83,6 @@
    "ajustements": {},
    "publie_le": "2026-11-25"
   },
-  "SR-FHYIK": {
-   "description": "Projet de démarrer en mixte, rurale en priorité et canine en complément · Diplôme récent, sans pratique depuis la sortie d'école · Recherche une clinique mixte prête à former à la rurale",
-   "empreinte": "85c57864dfc4a882",
-   "ajustements": {
-    "titre": "Vétérinaire canin/rural",
-    "pratiques": [
-     "Bovins",
-     "Canine"
-    ]
-   },
-   "publie_le": "2026-10-28"
-  },
   "SR-FOUOB": {
    "description": "Imagerie, cardiologie et analyses de laboratoire, consultation canine en autonomie · Exercice exclusif en animaux de compagnie, généraliste comme référé · Cherche une structure équipée, ouverte à la reprise de la chirurgie",
    "empreinte": "2b4b5a3fb4d66692",
@@ -346,6 +334,15 @@
   "SR-EHC9L": {
    "ajustements": {
     "specialites": []
+   }
+  },
+  "SR-FHYIK": {
+   "ajustements": {
+    "titre": "Vétérinaire canin/rural",
+    "pratiques": [
+     "Bovins",
+     "Canine"
+    ]
    }
   },
   "SR-GEYMI": {
