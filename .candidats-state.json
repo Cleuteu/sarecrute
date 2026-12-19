@@ -25,12 +25,6 @@
    "ajustements": {},
    "publie_le": "2026-10-28"
   },
-  "SR-8GHJZ": {
-   "description": "Préconsultations, comptes rendus, soins de plaies et fermeture de chirurgies, aide opératoire · Stages de fin de cursus en urgence et en référé · Recherche une structure généraliste qui forme à la chirurgie de convenance",
-   "empreinte": "afa8d99d19908074",
-   "ajustements": {},
-   "publie_le": "2026-10-28"
-  },
   "SR-AACBG": {
    "description": "Examen clinique en apprentissage, contention et assistance chirurgicale · Stages en animaux de compagnie durant le cursus, sans exercice en autonomie · Cherche un premier poste encadré, ouvert aux gardes de nuit et de week-end",
    "empreinte": "1ab8ea45ce25fef8",
@@ -141,6 +135,12 @@
    "ajustements": {},
    "publie_le": "2026-11-24"
   },
+  "SR-LECXG": {
+   "description": "Chirurgie de convenance chien et chat et chirurgie des tissus mous en autonomie, consultation courante · Parcours en clientèle généraliste canine · Recherche une structure équipée qui forme à l'imagerie, intérêt pour les urgences",
+   "empreinte": "691d519d83216bc6",
+   "ajustements": {},
+   "publie_le": "2026-12-19"
+  },
   "SR-MAGZO": {
    "description": "Autonome en chirurgie de convenance, en radiographie et en échographie abdominale · Gardes de nuit et suivi d'hospitalisation pendant le cursus · Recherche une équipe soudée qui accompagne la montée en chirurgie des tissus mous",
    "empreinte": "df46e1e75fd33b02",
@@ -249,6 +249,12 @@
    "empreinte": "1780a6ed5661d79e",
    "ajustements": {},
    "publie_le": "2026-11-27"
+  },
+  "SR-WZ6DA": {
+   "description": "Coliques, sutures, gynécologie de saison et anesthésie gazeuse en équine · Convenance féline en autonomie après un passage en clientèle mixte · Recherche une équipe qui accompagne la montée en autonomie et forme à la rurale",
+   "empreinte": "c9eca8b271007de1",
+   "ajustements": {},
+   "publie_le": "2026-12-19"
   },
   "SR-XRQCM": {
    "description": "Gestes de base en canine : prises de sang, injections, cathéters et radiographie · Habitude du suivi d'hospitalisation et des nuits · Vise une petite structure qui accompagne la montée en consultation et en chirurgie de convenance",
