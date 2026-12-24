@@ -31,16 +31,6 @@
    "ajustements": {},
    "publie_le": "2026-11-11"
   },
-  "SR-BEMQN": {
-   "description": "Consultation, médecine générale et médecine interne · Expérience confirmée en canine, débuts en remplacements · Recherche un poste salarié à dominante médicale, avec peu de gardes",
-   "empreinte": "ceba89a8d079ce3d",
-   "ajustements": {
-    "specialites": [
-     "Médecine interne"
-    ]
-   },
-   "publie_le": "2026-10-28"
-  },
   "SR-CG0YZ": {
    "description": "Consultation, médecine générale, détartrages et retraits de masse en autonomie · Bonnes bases en médecine interne, cas menés au bout avant de référer · Souhaite une structure organisée qui accompagne la montée en imagerie",
    "empreinte": "ab0f10b6af209e2f",
@@ -295,6 +285,13 @@
     "pratiques": [
      "Canine",
      "Bovins"
+    ]
+   }
+  },
+  "SR-BEMQN": {
+   "ajustements": {
+    "specialites": [
+     "Médecine interne"
     ]
    }
   },
